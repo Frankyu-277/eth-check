@@ -1,0 +1,11 @@
+.venv/
+venv/
+.env
+__pycache__/
+.DS_Store
+.DS_Store data
+**/.DS_Store
+out/
+data/combined/temp/
+data/mythril_results/
+*.err.txt
